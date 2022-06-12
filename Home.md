@@ -1,1 +1,1 @@
-Welcome to the Anti-Debug-Collection wiki!
+You can check the functionality of the anti-debuggers here.
